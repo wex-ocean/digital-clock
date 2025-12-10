@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="bg-animation">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="container">
+        <div class="clock-card">
+            
+            <div class="title">
+                <h1>Digital Clock</h1>
+            </div>
+
+            <div class="date-display">
+                <p id="date"></p>
+            </div>
+            <div class="time-display">
+                <div class="time-segment">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Hours</div>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-segment">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-segment">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+
+                <div class="period">
+                    <div class="period-value" id="period">AM</div>
+                    <div class="period-label">Period</div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p style="">Your Prime Time Access</p>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="app.js"></script>
+</html>
